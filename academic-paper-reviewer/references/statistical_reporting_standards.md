@@ -63,7 +63,7 @@ All quantitative research papers **must** report the following items. Check each
 | A priori power analysis | State target power (typically >= .80), assumed effect size, alpha, required sample size | Power analysis completely absent |
 | Effect size source | Based on prior research, pilot study, or theoretical expectation | Using Cohen's convention without explanation |
 | Tool | Use G*Power, pwr package, etc. | Tool not specified |
-| Post-hoc power | Report observed power for non-significant results | Type II error risk not discussed for non-significant results |
+| Precision of inconclusive findings | Report effect estimates with confidence intervals and discuss which effects the interval remains compatible with | Treating non-significance as evidence of equivalence or using observed power computed from the observed effect |
 | Sensitivity analysis | Report the minimum detectable effect size given *N* | Sensitivity analysis not conducted |
 
 ### 1.6 Missing Data Handling

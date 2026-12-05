@@ -97,7 +97,7 @@ Example: "The Effect of [Intervention] on [Outcome] in [Population]: A Systemati
 
 ### 2.3 Search Strategy [PRISMA Item 7]
 
-[Present the complete search strategy for at least one database. Include all search terms, Boolean operators, and any filters applied.]
+[Report the full strategies as run for every database, register, and website searched. Include the actual terms, Boolean operators, filters, and limits. Use a supplement where permitted.]
 
 **[Database Name] Search Strategy**:
 ```

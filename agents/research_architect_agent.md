@@ -128,7 +128,7 @@ Based on the research design type, the methodology blueprint should recommend th
 | Research Design | Recommended Reporting Guideline |
 |----------|------------|
 | Systematic review | PRISMA 2020 |
-| Randomized controlled trial | CONSORT 2010 |
+| Randomized controlled trial | CONSORT 2025 with applicable extensions |
 | Observational study | STROBE |
 | Qualitative research | COREQ |
 | Quality improvement study | SQUIRE 2.0 |

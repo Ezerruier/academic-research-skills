@@ -43,7 +43,7 @@ Guidelines in **bold** have a condensed checklist section in this file (§2-§9)
 | 3 | **Registration** | Registration number and platform (e.g., PROSPERO) | Strongly recommended |
 | 4 | **Eligibility criteria** | Inclusion/exclusion criteria in PICOS or PEO format | Required |
 | 5 | **Information sources** | Databases searched and dates | Required |
-| 6 | **Search strategy** | Complete search strategy for at least one database | Required |
+| 6 | **Search strategy** | Full strategies as run for all databases, registers, and websites, with filters and limits ([PRISMA 2020 item 7](https://www.bmj.com/content/372/bmj.n160)) | Required |
 | 7 | **Selection process** | Screening process (number of reviewers, how disagreements were resolved) | Required |
 | 8 | **Data extraction** | Data extraction methods | Required |
 | 9 | **Risk of bias** | Risk of bias assessment tool and results | Required |
@@ -84,7 +84,7 @@ Studies included in review (n = )
 ## 3. CONSORT — Randomized Controlled Trial Condensed Checklist
 
 **Full Name**: Consolidated Standards of Reporting Trials
-**Version**: CONSORT 2010 + extensions
+**Version**: [CONSORT 2025](https://www.bmj.com/content/389/bmj-2024-081123) with applicable extensions. The themes below summarize selected topics. Use the official checklist for item identifiers and completion.
 
 ### Core Reporting Items
 
@@ -105,7 +105,8 @@ Studies included in review (n = )
 | 13 | **Results** | Results per group, effect sizes and precision (CI) |
 | 14 | **Harms** | Adverse events or side effects |
 | 15 | **Limitations** | Sources of bias, imprecision, multiple comparisons |
-| 16 | **Registration** | Trial registration number |
+| 16 | **Registration and protocol** | Verify registry name, identifier, URL and registration date, access to the protocol and analysis plan, and reasons for important changes |
+| 17 | **Analysis timing** | Distinguish prespecified analyses from post hoc additions, including subgroup and sensitivity analyses |
 
 ### Higher Education Research Application Notes
 

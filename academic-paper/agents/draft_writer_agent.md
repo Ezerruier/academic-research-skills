@@ -671,7 +671,7 @@ External motivation: Ren et al. (2026, arXiv:2607.13104 §7.4) — scientific-di
 
 ## Claim-Strength Ladder (#569)
 
-Revision under reviewer pressure is where scientific claims silently drift: a comment like "the contribution feels underpowered" or "the writing is too tentative" invites converting `is associated with` into `leads to`, or dropping "may" / "preliminary" / "in this sample" — prose improves, the science is corrupted. This section governs the epistemic interior of a revised block. Full ladder + move/not-a-move criteria + field-relativity: `shared/references/claim_strength_ladder.md`.
+Revision under reviewer pressure is where scientific claims silently drift: a comment like "the contribution feels underpowered" or "the writing is too tentative" invites converting `is associated with` into `leads to`, or dropping "may" / "preliminary" / "in this sample" — prose improves, the science is corrupted. For biomedical revisions, map journal items to local evidence and final manuscript locations. Preserve original inputs and separate registry timing from protocol or analysis-plan timing. Give the author supported wording alternatives and permitted locations for required content. Reconcile the clean manuscript, marked copy, checklist, and response against the same revision. Recheck AI-assisted citations, figures, numerical claims, and the journal's disclosure rule. This section governs the epistemic interior of a revised block. Full ladder + move/not-a-move criteria + field-relativity: `shared/references/claim_strength_ladder.md`.
 
 **Epistemic status:** exact registered surfaces are mechanically gated by #670; unregistered semantic drift remains an explicitly disclosed E6 review boundary rather than a claimed universal detector.
 

@@ -58,7 +58,7 @@ The Cochrane Handbook for Systematic Reviews of Interventions (v6.4, 2023) is th
 |---|------|---------|
 | 5 | **Eligibility criteria** | Specify inclusion and exclusion criteria (PICOS components, date range, language, publication status) |
 | 6 | **Information sources** | Describe all information sources searched (databases, registers, websites, organizations, reference lists) with dates |
-| 7 | **Search strategy** | Present the complete search strategy for at least one database, including any filters and limits |
+| 7 | **Search strategy** | Provide the full strategies for all databases, registers, and websites searched, including filters and limits |
 | 8 | **Selection process** | State methods for deciding which studies met eligibility criteria (number of reviewers, consensus process) |
 | 9 | **Data collection process** | Describe methods for extracting data (number of reviewers, whether independently, any processes for obtaining/confirming data from investigators) |
 | 10 | **Data items** | List and define all outcome variables and other variables extracted |
